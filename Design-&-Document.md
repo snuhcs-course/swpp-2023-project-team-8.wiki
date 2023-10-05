@@ -4,7 +4,7 @@
 # System Design
 ## System Architecture
 ## Class Diagram & Data Models
-### Frontendd
+### Frontend
 ### Backend
 ## Implementation Details
 ### API
