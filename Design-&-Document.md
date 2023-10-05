@@ -3,19 +3,19 @@
 
 # System Design
 ## System Architecture
-- [ ] PP1
+- PP1
 
 ## Class Diagram & Data Models
-- [ ] PP2
+- PP2
 ### Frontend
-- [ ] PP2
+- PP2
 
 ### Backend
-- [ ] PP2
+- PP2
 
 ## Implementation Details
 ### API
-- [ ] PP1
+- PP1
 
 ### External Library
 - [ ]
