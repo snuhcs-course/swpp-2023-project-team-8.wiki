@@ -1,4 +1,3 @@
-[[toc]]
 # Revision History
 ## Current: 1.0
 
