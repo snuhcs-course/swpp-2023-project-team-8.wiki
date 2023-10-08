@@ -162,26 +162,26 @@ Flow:
 
 ## Non-functional Requirements
 **1. Usability**<br>
-The app should feature a user-friendly interface with intuitive navigation to ensure users can smoothly create meetups, find friends, and use other functionalities without confusion.
+The app should feature a user-friendly interface with intuitive navigation to ensure users can smoothly create meetups, find friends, and use other functionalities without confusion.<br>
 **2. Performance**<br>
-The app must be able to handle simultaneous usage by multiple users without compromising on speed or performance. Latency should be minimized, particularly in features that involve real-time location tracking and communication, to provide a seamless user experience.
+The app must be able to handle simultaneous usage by multiple users without compromising on speed or performance. Latency should be minimized, particularly in features that involve real-time location tracking and communication, to provide a seamless user experience.<br>
 **3. Availability**<br>
-The app should be available for use 24/7, ensuring users can create meetups and interact without interruption. The system should guarantee a high percentage (e.g., 99.5%) of uptime, factoring in any planned maintenance or unexpected downtimes.
+The app should be available for use 24/7, ensuring users can create meetups and interact without interruption. The system should guarantee a high percentage (e.g., 99.5%) of uptime, factoring in any planned maintenance or unexpected downtimes.<br>
 **4. Scalability**<br>
-With the potential for a growing user base and increased data load, the app must be designed to scale seamlessly. This entails being able to manage more users, data, and transactions in the future without impacting the current performance and user experience.
+With the potential for a growing user base and increased data load, the app must be designed to scale seamlessly. This entails being able to manage more users, data, and transactions in the future without impacting the current performance and user experience.<br>
 **5. Security**<br>
-User data, especially involving location and personal communication, must be securely stored and transmitted. Implement robust authentication mechanisms, data encryption, and compliance with data protection regulations (like GDPR) to safeguard user privacy and security.
+User data, especially involving location and personal communication, must be securely stored and transmitted. Implement robust authentication mechanisms, data encryption, and compliance with data protection regulations (like GDPR) to safeguard user privacy and security.<br>
 **6. Compatibility**<br>
-The app must be compatible with various versions of Android OS and adapt to different screen sizes and resolutions. This ensures that the app is accessible to users with different devices and OS versions.
+The app must be compatible with various versions of Android OS and adapt to different screen sizes and resolutions. This ensures that the app is accessible to users with different devices and OS versions.<br>
 **7. Reliability**<br>
-The app should function reliably under all conditions and provide consistent results. Error handling should be robust, providing useful error messages and logs to diagnose and resolve issues promptly. In the case of failure, the app should be able to recover gracefully without data loss.
+The app should function reliably under all conditions and provide consistent results. Error handling should be robust, providing useful error messages and logs to diagnose and resolve issues promptly. In the case of failure, the app should be able to recover gracefully without data loss.<br>
 **8. Maintainability**<br>
-The codebase should be structured and documented in a way that allows for easy maintenance and future updates. Adopting best practices and design patterns will ensure that the system can be updated, bugs can be fixed, and new features can be added with minimal effort.
+The codebase should be structured and documented in a way that allows for easy maintenance and future updates. Adopting best practices and design patterns will ensure that the system can be updated, bugs can be fixed, and new features can be added with minimal effort.<br>
 **9. Data Integrity**<br>
-Data related to user profiles, meetups, and communications should be accurate and consistent across the system. Implementing validations and checks will ensure that the data stored and retrieved maintains its integrity and truthfulness.
+Data related to user profiles, meetups, and communications should be accurate and consistent across the system. Implementing validations and checks will ensure that the data stored and retrieved maintains its integrity and truthfulness.<br>
 **10. Localization and Internationalization**<br>
 Even though the app is primarily designed for a specific university, consider designing it in a way that supports localization and internationalization, especially considering the diversity of students and potentially, different campuses in international locations.
 
 
-
+##
 
