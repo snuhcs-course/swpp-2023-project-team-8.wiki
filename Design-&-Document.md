@@ -13,6 +13,11 @@
 ### Backend
 - PP2
 
+### Data Model
+![data](https://github.com/snuhcs-course/swpp-2023-project-team-8/assets/80246502/b035d10d-5146-4c11-b204-491a0c9b8f80)
+
+
+
 ## Implementation Details
 ### API
 |Model|Method|URI|
