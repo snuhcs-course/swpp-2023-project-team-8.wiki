@@ -183,5 +183,5 @@ Data related to user profiles, meetups, and communications should be accurate an
 Even though the app is primarily designed for a specific university, consider designing it in a way that supports localization and internationalization, especially considering the diversity of students and potentially, different campuses in international locations.
 
 
-##User Interface Requirements
+## User Interface Requirements
 ![12](https://github.com/snuhcs-course/swpp-2023-project-team-8/assets/113297078/9ed0dc42-89fa-4167-bc69-8453ac7395f4)
