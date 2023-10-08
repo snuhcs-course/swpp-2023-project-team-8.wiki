@@ -183,5 +183,4 @@ Data related to user profiles, meetups, and communications should be accurate an
 Even though the app is primarily designed for a specific university, consider designing it in a way that supports localization and internationalization, especially considering the diversity of students and potentially, different campuses in international locations.
 
 
-##
-
+##User Interface Requirements
