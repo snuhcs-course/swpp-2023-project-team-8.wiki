@@ -68,3 +68,4 @@ After implementing the code in each iteration, we will do a unit test to check i
 The test code will provide an intuitive view of the test operation by dividing the detailed description and content into conditional, execution, and result.
 
 ### Acceptance Testing
+Rather than considering the software's internal structure or implementation method, we will test it from a real user's perspective. It will be conducted in a black box test format that does not care about software internal code. By clearly understanding the requirements and smooth communication between users and developers, the end goal will be to ensure that software developed based on user stories actually meets the needs of users.
