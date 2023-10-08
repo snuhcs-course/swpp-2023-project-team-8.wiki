@@ -6,7 +6,6 @@
 - PP1
 
 ## Class Diagram & Data Models
-- PP2
 ### Frontend
 - PP2
 
