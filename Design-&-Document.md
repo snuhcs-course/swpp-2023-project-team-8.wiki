@@ -17,7 +17,7 @@
 
 ### Data Model
 ![data](https://github.com/snuhcs-course/swpp-2023-project-team-8/assets/80246502/4bebd805-0b21-4a89-b96a-82ca9b90717d)
-https://app.diagrams.net/#G1uIzNIgKI8t9zVApg0TH-Yxgr2cIn9B3B#%7B%22pageId%22%3A%22h-4pkvBzXZQuvuNi-dzR%22%7D
+![data](https://app.diagrams.net/#G1uIzNIgKI8t9zVApg0TH-Yxgr2cIn9B3B#%7B%22pageId%22%3A%22h-4pkvBzXZQuvuNi-dzR%22%7D)
 
 
 
