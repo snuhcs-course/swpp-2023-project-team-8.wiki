@@ -7,7 +7,7 @@
 
 ## Class Diagram & Data Models
 ### Frontend
-![](https://github.com/sggithi/Seonyam/assets/80246502/471ac9ed-f7ae-4b78-8ffe-c4db4b0b11bf)
+![](https://github.com/sggithi/Seonyam/assets/80246502/fb41e032-6eec-4746-a7ba-5bd88bd82a22)
 
 ### Backend
 - PP2
