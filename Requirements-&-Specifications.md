@@ -10,5 +10,6 @@ Rev. 1.0 2023/10/5 - initial version
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Our target is all students attending Seoul National University. Specifically, it is aimed at students who can disclose their location to their friends and want to be more active in meeting with friends.
 
 ## Competitive Landscape
-- [ ] PM
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Our services support 'Location sharing', 'Creating a meeting', 'Friend notification nearby', and 'Mission', comparison with other services such as 'Life360', 'Zenly'.
+![11](https://github.com/snuhcs-course/swpp-2023-project-team-8/assets/113297078/fbe0a11d-9ed0-40aa-ae3a-ab61250f2fd5)
 ## 
