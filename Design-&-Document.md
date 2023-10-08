@@ -53,4 +53,3 @@
 #### Backend
 - [Ruby On Rails](https://rubyonrails.org/)
 - [Sidekiq](https://rubyonrails.org/)
-- [
