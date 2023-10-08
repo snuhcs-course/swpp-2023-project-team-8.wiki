@@ -10,7 +10,7 @@
 ### Frontend
 ![frontend](https://github.com/snuhcs-course/swpp-2023-project-team-8/assets/80246502/117d4abb-d5e5-4384-9ea0-4a9befa57e59)
 
-### Backen
+### Backend
 ![backend](https://github.com/snuhcs-course/swpp-2023-project-team-8/assets/80246502/368cca65-b39d-4b1a-94ee-f20344063c5c)
 d
 
