@@ -64,4 +64,7 @@
 
 ## Testing Plan
 ### Unit Testing & Integration Testing
+After implementing the code in each iteration, we will do a unit test to check if it works normally. Integration tests will test multiple modules at once to see if the service works as desired. From simply sending a request for one api and checking the response, you can check the overall operation by sending several api in the order in which you planned according to the operation scenario of the service.
+The test code will provide an intuitive view of the test operation by dividing the detailed description and content into conditional, execution, and result.
+
 ### Acceptance Testing
