@@ -8,14 +8,15 @@
 
 ## Class Diagram & Data Models
 ### Frontend
-![frontend](https://github.com/snuhcs-course/swpp-2023-project-team-8/assets/80246502/2b04575b-2f5c-4f62-923d-cba8ad06ba51)
+![frontend](https://github.com/snuhcs-course/swpp-2023-project-team-8/assets/80246502/d9f5ad4c-6538-4573-8dda-0b87834c089c)
 
-### Backend
-![backend](https://github.com/snuhcs-course/swpp-2023-project-team-8/assets/80246502/4555e92e-9f27-47c5-b5d5-0f2c1b64c9fa)
+### Backen
+![backend](https://github.com/snuhcs-course/swpp-2023-project-team-8/assets/80246502/368cca65-b39d-4b1a-94ee-f20344063c5c)
+d
 
 
 ### Data Model
-![data](https://github.com/snuhcs-course/swpp-2023-project-team-8/assets/80246502/b035d10d-5146-4c11-b204-491a0c9b8f80)
+![data](https://github.com/snuhcs-course/swpp-2023-project-team-8/assets/80246502/4bebd805-0b21-4a89-b96a-82ca9b90717d)
 
 
 
