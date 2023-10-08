@@ -8,7 +8,8 @@
 
 ## Class Diagram & Data Models
 ### Frontend
-![frontend](https://github.com/sggithi/Seonyam/assets/80246502/f1e0bd2f-9b8a-494d-a005-13d45b72abb1)
+![frontend](https://github.com/snuhcs-course/swpp-2023-project-team-8/assets/80246502/babe1945-00cf-41cf-978a-40ec8f0a9746)
+
 
 ### Backend
 - PP2
