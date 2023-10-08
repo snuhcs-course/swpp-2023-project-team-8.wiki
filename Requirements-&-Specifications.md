@@ -184,3 +184,4 @@ Even though the app is primarily designed for a specific university, consider de
 
 
 ##User Interface Requirements
+![12](https://github.com/snuhcs-course/swpp-2023-project-team-8/assets/113297078/9ed0dc42-89fa-4167-bc69-8453ac7395f4)
