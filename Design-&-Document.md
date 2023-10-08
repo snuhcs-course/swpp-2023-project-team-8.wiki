@@ -59,6 +59,6 @@
 - [Ruby On Rails](https://rubyonrails.org/)
 - [Sidekiq](https://rubyonrails.org/)
 
-# Testing Plan
-## Unit Testing & Integration Testing
-## Acceptance Testing
+## Testing Plan
+### Unit Testing & Integration Testing
+### Acceptance Testing
