@@ -11,7 +11,8 @@
 ![frontend](https://github.com/snuhcs-course/swpp-2023-project-team-8/assets/80246502/2b04575b-2f5c-4f62-923d-cba8ad06ba51)
 
 ### Backend
-- PP2
+![backend](https://github.com/snuhcs-course/swpp-2023-project-team-8/assets/80246502/4555e92e-9f27-47c5-b5d5-0f2c1b64c9fa)
+
 
 ### Data Model
 ![data](https://github.com/snuhcs-course/swpp-2023-project-team-8/assets/80246502/b035d10d-5146-4c11-b204-491a0c9b8f80)
