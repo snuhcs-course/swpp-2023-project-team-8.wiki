@@ -1,6 +1,6 @@
 # Revision History
 ## Current: 2.0
-Rev. 1.0 2023/10/5 - initial version
+Rev. 1.0 2023/10/5 - initial version<br/>
 Rev. 2.0 2023/10/12 - add structure
 
 # System Design
