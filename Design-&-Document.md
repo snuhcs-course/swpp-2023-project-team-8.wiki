@@ -1,5 +1,7 @@
 # Revision History
-## Current: 1.0
+## Current: 2.0
+Rev. 1.0 2023/10/5 - initial version
+Rev. 2.0 2023/10/12 - add structure
 
 # System Design
 ## System Architecture
@@ -18,7 +20,8 @@
 ### Data Model
 ![data](https://github.com/snuhcs-course/swpp-2023-project-team-8/assets/80246502/4bebd805-0b21-4a89-b96a-82ca9b90717d)
 
-
+### Structure
+![structure](https://github.com/snuhcs-course/swpp-2023-project-team-8/assets/80246502/1bc9ebc2-88e6-44da-9a9f-92d3a8740f44)
 
 
 ## Implementation Details
