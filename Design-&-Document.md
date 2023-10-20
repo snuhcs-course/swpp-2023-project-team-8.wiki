@@ -21,7 +21,7 @@ Rev. 2.0 2023/10/12 - add structure
 ![data](https://github.com/snuhcs-course/swpp-2023-project-team-8/assets/80246502/4bebd805-0b21-4a89-b96a-82ca9b90717d)
 
 ### Structure
-![structure](https://github.com/snuhcs-course/swpp-2023-project-team-8/assets/80246502/1bc9ebc2-88e6-44da-9a9f-92d3a8740f44)
+![android](https://github.com/snuhcs-course/swpp-2023-project-team-8/assets/80246502/70f93b84-728c-40b3-8689-71b1ff7e57d0)
 
 
 ## Implementation Details
@@ -69,6 +69,7 @@ Rev. 2.0 2023/10/12 - add structure
 ### Unit Testing & Integration Testing
 After implementing the code in each iteration, we will do a unit test to check if it works normally. Integration tests will test multiple modules at once to see if the service works as desired. From simply sending a request for one api and checking the response, you can check the overall operation by sending several api in the order in which you planned according to the operation scenario of the service.
 The test code will provide an intuitive view of the test operation by dividing the detailed description and content into conditional, execution, and result.
+ 
 
 ### Acceptance Testing
 Rather than considering the software's internal structure or implementation method, we will test it from a real user's perspective. It will be conducted in a black box test format that does not care about software internal code. By clearly understanding the requirements and smooth communication between users and developers, the end goal will be to ensure that software developed based on user stories actually meets the needs of users.
