@@ -1,9 +1,9 @@
 # Revision History
 ## Current: 2.0
-Rev. 1.0 2023/10/5 - initial version<br/>
-Rev. 2.0 2023/10/12 - add structure
-Rev. 2.1 2023/10/20 - update structure
-Rev. 2.2 2023/10/26 - specify framework for test
+- Rev. 1.0 2023/10/5 - initial version
+- Rev. 2.0 2023/10/12 - add structure
+- Rev. 2.1 2023/10/20 - update structure
+- Rev. 2.2 2023/10/26 - specify framework for test
 
 # System Design
 ## System Architecture
