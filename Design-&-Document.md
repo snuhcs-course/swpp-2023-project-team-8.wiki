@@ -3,6 +3,7 @@
 Rev. 1.0 2023/10/5 - initial version<br/>
 Rev. 2.0 2023/10/12 - add structure
 Rev. 2.1 2023/10/20 - update structure
+Rev. 2.2 2023/10/26 - specify framework for test
 
 # System Design
 ## System Architecture
@@ -70,6 +71,7 @@ Rev. 2.1 2023/10/20 - update structure
 ### Unit Testing & Integration Testing
 After implementing the code in each iteration, we will do a unit test to check if it works normally. Integration tests will test multiple modules at once to see if the service works as desired. From simply sending a request for one api and checking the response, you can check the overall operation by sending several api in the order in which you planned according to the operation scenario of the service.
 The test code will provide an intuitive view of the test operation by dividing the detailed description and content into conditional, execution, and result.
+We'll use `rspec` to test backend and `JUnit` or `kotest` for testing client.
  
 
 ### Acceptance Testing
