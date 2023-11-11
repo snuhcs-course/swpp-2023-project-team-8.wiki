@@ -170,12 +170,12 @@ If you are close, I would like to meet each other and do assignments in the same
 (When) The user wants to add friends to each other.
 (Then) You add friends to each other.
 
-    2-1. The team members who have been added as friends would like to decide when to meet next time.
+  2-1. The team members who have been added as friends would like to decide when to meet next time.
 (Given) We've become friends with each other.
 (When) Each person accidentally checks their cell phones after class. Ensure that your team members are close. Attempt to create MeetUp.
 The application recommends places to meet each other in school.
 
-    2-2. The team members who have been added as friends would like to decide when to meet next time.
+  2-2. The team members who have been added as friends would like to decide when to meet next time.
 (Given) Friends have been added to each other.
 (When) Each one is moving around on the campus after class. The alarm goes off because they are close to each other.
 (Then) Create MeetUp and decide where to meet and meet.
