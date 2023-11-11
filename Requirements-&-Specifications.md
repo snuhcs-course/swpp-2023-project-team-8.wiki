@@ -160,6 +160,44 @@ Flow:
 2. The user clicks on each badge to view details.
 3. The system displays detailed information about the badges.
 
+
+### User Stories
+* **User Stories:**<br>
+
+1. I want to work on a team project project with my team members at the same time on the campus
+If you are close, I would like to meet each other and do assignments in the same case.
+(Given) The user has already logged in and the team members met in class.
+(When) The user wants to add friends to each other.
+(Then) You add friends to each other.
+
+2-1. The team members who have been added as friends would like to decide when to meet next time.
+(Given) We've become friends with each other.
+(When) Each person accidentally checks their cell phones after class. Ensure that your team members are close. Attempt to create MeetUp.
+The application recommends places to meet each other in school.
+
+2-2. The team members who have been added as friends would like to decide when to meet next time.
+(Given) Friends have been added to each other.
+(When) Each one is moving around on the campus after class. The alarm goes off because they are close to each other.
+(Then) Create MeetUp and decide where to meet and meet.
+
+3. Team members have not decided where to meet each other. I'd like to decide where to meet.
+(Given) We have confirmed that the team members are close to each other.
+(When) Team members have not decided where to meet each other. I'd like to decide where to meet using the application's recommended function. Attempt to create MeetUp.
+(Then) The application recommends a place to meet each other on the school campus.
+
+4. Team members want to create a final MeetUp.
+(Given) When I created MeetUp, I wrote a title, date, and description and invited friends.
+(When) Select the recommended location yourself and press the Create button.
+(then) Final MeetUp has been created.
+
+5. As a user, I want to achieve missions and get badges.
+(Given) The user has already logged in.
+(When) As a user, I want to see my badges and to view detail. The user navigates to the missions menu.
+(Then) The application shows details and missions.
+
+
+
+
 ## Non-functional Requirements
 **1. Usability**<br>
 The app should feature a user-friendly interface with intuitive navigation to ensure users can smoothly create meetups, find friends, and use other functionalities without confusion.<br>
