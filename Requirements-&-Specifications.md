@@ -1,7 +1,8 @@
 # Requirements & Specifications
 
 ## Revision History
-Rev. 1.0 2023/10/5 - initial version
+Rev. 1.0 2023/10/5 - initial version<br>
+Rev. 1.1 2023/11/30 - UAT update
 
 ## Project Abstract
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;When I take classes at school, I sometimes feel like I want to meet my friends. I want to make an appointment with my friend, or I want to run into my friend by chance while walking down the street. I also want to know where my friends live even if I don't meet them in person. However, since each of my friends takes different subjects, it is difficult to know where they are currently. This problen was solved by sharing the location with friends without having to ask them where they are every time. 'ShafShaf' app will be an app that increases interaction between people within Seoul National University. If you are inside Seoul National University, you can find out the current location of your friends by displaying your location and the locations of your friends inside Seoul National University on the map. Sharing your location with friends will help you build friendships. You can schedule meetings with friends through the app. Additionally, there is a function that generates a notification when a friend is nearby and a function that allows you to collect badges through various missions.
@@ -161,39 +162,28 @@ Flow:
 3. The system displays detailed information about the badges.
 
 
-### User Stories
-* **User Stories:**<br>
-
-1. I want to work on a team project project with my team members at the same time on the campus.<br>
-If you are close, I would like to meet each other and do assignments in the same case.<br>
-(Given) The user has already logged in and the team members met in class.<br>
-(When) The user wants to add friends to each other.<br>
-(Then) You add friends to each other.
-
-2-1. The team members who have been added as friends would like to decide when to meet next time.<br>
-(Given) Friends have been added to each other.<br>
-(When) Each person accidentally checks their cell phones after class. Ensure that your team members are close. Attempt to create MeetUp.<br>
-(Then) The application recommends places to meet each other in school.
-
-2-2. The team members who have been added as friends would like to decide when to meet next time.<br>
-(Given) Friends have been added to each other.<br>
-(When) Each one is moving around on the campus after class. The alarm goes off because they are close to each other.<br>
-(Then) Create MeetUp and decide where to meet and meet.
-
-3. Team members have not decided where to meet each other. I'd like to decide where to meet.<br>
-(Given) We have confirmed that the team members are close to each other.<br>
-(When) Team members have not decided where to meet each other. I'd like to decide where to meet using the application's recommended function. Attempt to create MeetUp.<br>
-(Then) The application recommends a place to meet each other on the school campus.
-
-4. Team members want to create a final MeetUp.<br>
-(Given) When I created MeetUp, I wrote a title, date, and description and invited friends.<br>
-(When) Select the recommended location yourself and press the Create button.<br>
-(Then) Final MeetUp has been created.
-
-5. As a user, I want to achieve missions and get badges.<br>
+## User Stories
+### As a user, I want to create an account for the app and login.
+(Given) User got email verification code by clicking send button in register UI. <br>
+(When) User inputs necessary information including verification code and clicks register button.<br>
+(Then) User account is created and now user can login with his/her authentication information.<br>
+### As a user, I want to make a friendship with other user and find his/her location on the map.
+(Given) There are two user registered on the app who wants to be friend.<br>
+(When) One user sends a friend request to other with his/her email and he/she accepts the request.<br>
+(Then) They are now friends and can find out each other on the Map UI.<br>
+### As a user, I want to get place recommendation for project team meeting.
+(Given) There are friendships between each team members. <br>
+(When) Press (+) button in Map UI and input necessary information and invite friends to create MeetUp.<br>
+(Then) The application recommends a place to meet each other on the school campus.<br>
+### As a user, I want to see available missions that I can clear.
 (Given) The user has already logged in.<br>
-(When) As a user, I want to see my badges and to view detail. The user navigates to the missions menu.<br>
-(Then) The application shows details and missions.
+(When) User navigates to mission tab.<br>
+(Then) The application shows details of various missions.<br>
+### As a user, I want to get notified if a friend is really close to me.
+(Given) Two users with friendship are very close.<br>
+(When) One user enters the app.<br>
+(Then) A notification is shown that friend is nearby.<br>
+
 
 
 
