@@ -2,7 +2,8 @@
 
 ## Revision History
 Rev. 1.0 2023/10/5 - initial version<br>
-Rev. 1.1 2023/11/30 - User Stories update
+Rev. 1.1 2023/11/30 - User Stories update<br>
+Rev. 1.2 2023/12/2 - User Stories update
 
 ## Project Abstract
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;When I take classes at school, I sometimes feel like I want to meet my friends. I want to make an appointment with my friend, or I want to run into my friend by chance while walking down the street. I also want to know where my friends live even if I don't meet them in person. However, since each of my friends takes different subjects, it is difficult to know where they are currently. This problen was solved by sharing the location with friends without having to ask them where they are every time. 'ShafShaf' app will be an app that increases interaction between people within Seoul National University. If you are inside Seoul National University, you can find out the current location of your friends by displaying your location and the locations of your friends inside Seoul National University on the map. Sharing your location with friends will help you build friendships. You can schedule meetings with friends through the app. Additionally, there is a function that generates a notification when a friend is nearby and a function that allows you to collect badges through various missions.
@@ -163,23 +164,23 @@ Flow:
 
 
 ## User Stories
-### As a user, I want to create an account for the app and login.
+### As a unregistered user who have just downloaded the app, I want to start the application and register to it, so that I can login to the app and start using it.
 (Given) User got email verification code by clicking send button in register UI. <br>
 (When) User inputs necessary information including verification code and clicks register button.<br>
 (Then) User account is created and now user can login with his/her authentication information.<br>
-### As a user, I want to make a friendship with other user and find his/her location on the map.
+### As a registered user, I want to make a friendship with other registered users, so that I can find his/her location on the map.
 (Given) There are two user registered on the app who wants to be friend.<br>
 (When) One user sends a friend request to other with his/her email and he/she accepts the request.<br>
 (Then) They are now friends and can find out each other on the Map UI.<br>
-### As a user, I want to get place recommendation for project team meeting.
+### As a user who made friendship with my team members, I want to get place recommendations for project team meeting, so that our team don't have to spend times on deciding place to meet.
 (Given) There are friendships between each team members. <br>
 (When) Press (+) button in Map UI and input necessary information and invite friends to create MeetUp.<br>
 (Then) The application recommends a place to meet each other on the school campus.<br>
-### As a user, I want to see available missions that I can clear.
+### As a registered user, I want to see available missions that I can clear, so that I can be more encouraged to use this app and meet many people.
 (Given) The user has already logged in.<br>
 (When) User navigates to mission tab.<br>
 (Then) The application shows details of various missions.<br>
-### As a user, I want to get notified if a friend is really close to me.
+### As a user who wants to meet my friends more often, I want to get notified by app when my friends are close enough to me, so that I can contact him/her to instantly meet up.
 (Given) Two users with friendship are very close.<br>
 (When) One user enters the app.<br>
 (Then) A notification is shown that friend is nearby.<br>
