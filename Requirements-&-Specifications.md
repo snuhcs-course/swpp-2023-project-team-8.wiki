@@ -3,7 +3,7 @@
 ## Revision History
 Rev. 1.0 2023/10/5 - initial version<br>
 Rev. 1.1 2023/11/30 - User Stories update<br>
-Rev. 1.2 2023/12/2 - User Stories update
+Rev. 1.2 2023/12/2 - User Stories update<br>
 Rev. 2.0 2023/12/3 - UI Requirements update
 
 ## Project Abstract
