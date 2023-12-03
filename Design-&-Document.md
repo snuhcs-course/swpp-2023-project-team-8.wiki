@@ -4,6 +4,7 @@
 - Rev. 2.0 2023/10/12 - add structure
 - Rev. 2.1 2023/10/20 - update structure
 - Rev. 2.2 2023/10/26 - specify framework for test
+- Rev. 3.0 2023/12/03 - Add test coverage and report
 
 # System Design
 ## System Architecture
