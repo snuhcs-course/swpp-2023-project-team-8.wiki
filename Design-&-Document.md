@@ -8,7 +8,8 @@
 
 # System Design
 ## System Architecture
-![스크린샷 2023-10-08 14-57-31](https://github.com/snuhcs-course/swpp-2023-project-team-8/assets/44280450/3101445f-fac7-4b8f-bc9f-c56ba27efb0a)
+<img width="1458" alt="image" src="https://github.com/snuhcs-course/swpp-2023-project-team-8/assets/44280450/5947051d-4bdb-4d15-9e08-d3759ff311b8">
+
 
 
 ## Class Diagram & Data Models
