@@ -122,6 +122,13 @@ Whole: 53.49%
 <img width="1426" alt="스크린샷 2023-12-03 오후 8 11 34" src="https://github.com/snuhcs-course/swpp-2023-project-team-8/assets/44280450/4d4ab039-e29f-4975-b5d9-ed0a8b06a6e7">
 <img width="1428" alt="스크린샷 2023-12-03 오후 8 11 40" src="https://github.com/snuhcs-course/swpp-2023-project-team-8/assets/44280450/9967b2e3-f856-4bd3-81ac-12fafc6ef935">
 
+#### Testing Report - Client
+*Coverage*
+<img width="1491" alt="스크린샷 2023-12-03 오후 8 25 59" src="https://github.com/snuhcs-course/swpp-2023-project-team-8/assets/44280450/8b82b9ec-974b-4ec8-8932-99c01fd1ca74">
+
+*Report*
+<img width="1421" alt="스크린샷 2023-12-03 오후 8 24 40" src="https://github.com/snuhcs-course/swpp-2023-project-team-8/assets/44280450/1da74df6-5248-471c-b2b5-536af9763619">
+
 
 ### Acceptance Testing
 Rather than considering the software's internal structure or implementation method, we will test it from a real user's perspective. It will be conducted in a black box test format that does not care about software internal code. By clearly understanding the requirements and smooth communication between users and developers, the end goal will be to ensure that software developed based on user stories actually meets the needs of users.
