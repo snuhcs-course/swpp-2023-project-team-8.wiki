@@ -5,6 +5,7 @@
 - Rev. 2.1 2023/10/20 - update structure
 - Rev. 2.2 2023/10/26 - specify framework for test
 - Rev. 3.0 2023/12/03 - Add test coverage and report
+- Rev. 3.1 2023/12/03 - Update Implementation Details - API
 
 # System Design
 ## System Architecture
@@ -32,31 +33,31 @@
 ### API
 |Model|Method|URI|
 |------|---|---|
-|User|POST|/signup|
-||GET|/verification-email|
-||GET|/verify?code=\<verification-code\>|
-||POST|/login|
-||POST|/logout|
-||GET|/users/{user-id}|
-||GET|/users/me|
-||PATCH|/users/me|
-|Friend|POST|/friends/add|
-||GET|/friends/requests|
-||POST|/friends/accept|
-||POST|/friends/decline|
+|User|POST|/users|
+||POST|/verification_mails|
+||POST|/auth/login|
+||GET|/users/:id|
+||GET|/users/search?email=\<keyword\>|
+||DELETE|/users/:id|
+||GET|/users/:user_id/pending_requests|
+|Friend|POST|/friends|
 ||GET|/friends|
-||DELETE|/friends/{user-id}|
-|Location|GET|/locations/check-in|
-||GET|/locations/me|
-||GET|/locations/friends|
-||GET|/locations/search|
-|MeetUp|POST|/meetup|
-||GET|/meetups/location-recommendation|
-||GET|/meetups/{meetup-id}|
-||DELETE|/meetups/{meetup-id}|
-|Mission|GET|/missions/completed|
-||GET|/missions/incompleted|
-||GET|/missions/{mission-id}|
+||POST|/friends/:id/confirm|
+||GET|/friends/nearby|
+||DELETE|/friends/:id|
+|Location|GET|/check_ins|
+||POST|/check_ins|
+|MeetUp|POST|/meet_ups|
+||GET|/meetups|
+||GET|/meetups/:id|
+|Place|GET|/places/recommend|
+||GET|/places|
+||POST|/places|
+||GET|/places/:id|
+||PATCH/PUT|/places/:id|
+||DELETE|/places/:id|
+|Mission|GET|/missions|
+||POST|/missions/:id/mark_completed|
 
 
 ### External Library
@@ -64,6 +65,7 @@
 - [Jetpack Compose](https://developer.android.com/jetpack/compose?hl=ko)
 - [Android Room](https://developer.android.com/jetpack/androidx/releases/room?hl=ko)
 - [Retrofit](https://square.github.io/retrofit/)
+- [Hilt](https://developer.android.com/training/dependency-injection/hilt-android?hl=ko#hilt-and-dagger)
 
 #### Backend
 - [Ruby On Rails](https://rubyonrails.org/)
