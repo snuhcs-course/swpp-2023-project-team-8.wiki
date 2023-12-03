@@ -72,6 +72,46 @@
 After implementing the code in each iteration, we will do a unit test to check if it works normally. Integration tests will test multiple modules at once to see if the service works as desired. From simply sending a request for one api and checking the response, you can check the overall operation by sending several api in the order in which you planned according to the operation scenario of the service.
 The test code will provide an intuitive view of the test operation by dividing the detailed description and content into conditional, execution, and result.
 We'll use `rspec` to test backend and `JUnit` or `kotest` for testing client.
+
+#### Testing Report - Unit Test
+
+*Project name: Backend*
+
+Whole: 53.49%
+
+|File|Coverage|Covered|Missed|Total|
+|:--|--:|--:|--:|--:|
+|/Users/heka1024/workspace/swpp-2023-project-team-8/backend/app/controllers/application_controller.rb|81.25%|13|3|16|
+|/Users/heka1024/workspace/swpp-2023-project-team-8/backend/app/controllers/authentication_controller.rb|0.0%|0|15|15|
+|/Users/heka1024/workspace/swpp-2023-project-team-8/backend/app/controllers/check_ins_controller.rb|100.0%|10|0|10|
+|/Users/heka1024/workspace/swpp-2023-project-team-8/backend/app/controllers/friends/nearby_controller.rb|75.0%|3|1|4|
+|/Users/heka1024/workspace/swpp-2023-project-team-8/backend/app/controllers/friends_controller.rb|44.44%|8|10|18|
+|/Users/heka1024/workspace/swpp-2023-project-team-8/backend/app/controllers/missions_controller.rb|0.0%|0|8|8|
+|/Users/heka1024/workspace/swpp-2023-project-team-8/backend/app/controllers/places_controller.rb|0.0%|0|10|10|
+|/Users/heka1024/workspace/swpp-2023-project-team-8/backend/app/controllers/users/pending_requests_controller.rb|0.0%|0|14|14|
+|/Users/heka1024/workspace/swpp-2023-project-team-8/backend/app/controllers/users_controller.rb|66.67%|16|8|24|
+|/Users/heka1024/workspace/swpp-2023-project-team-8/backend/app/controllers/verification_mails_controller.rb|100.0%|12|0|12|
+|/Users/heka1024/workspace/swpp-2023-project-team-8/backend/app/mailers/application_mailer.rb|100.0%|3|0|3|
+|/Users/heka1024/workspace/swpp-2023-project-team-8/backend/app/mailers/mail_verification_token_mailer.rb|100.0%|5|0|5|
+|/Users/heka1024/workspace/swpp-2023-project-team-8/backend/app/models/application_record.rb|100.0%|2|0|2|
+|/Users/heka1024/workspace/swpp-2023-project-team-8/backend/app/models/check_in.rb|100.0%|7|0|7|
+|/Users/heka1024/workspace/swpp-2023-project-team-8/backend/app/models/concerns/id_in_ordered.rb|0.0%|0|6|6|
+|/Users/heka1024/workspace/swpp-2023-project-team-8/backend/app/models/friendship.rb|100.0%|8|0|8|
+|/Users/heka1024/workspace/swpp-2023-project-team-8/backend/app/models/mail_verification_token.rb|100.0%|19|0|19|
+|/Users/heka1024/workspace/swpp-2023-project-team-8/backend/app/models/mission.rb|66.67%|4|2|6|
+|/Users/heka1024/workspace/swpp-2023-project-team-8/backend/app/models/place.rb|0.0%|0|4|4|
+|/Users/heka1024/workspace/swpp-2023-project-team-8/backend/app/models/place/snu_adapter.rb|0.0%|0|23|23|
+|/Users/heka1024/workspace/swpp-2023-project-team-8/backend/app/models/region.rb|100.0%|1|0|1|
+|/Users/heka1024/workspace/swpp-2023-project-team-8/backend/app/models/user.rb|100.0%|18|0|18|
+|/Users/heka1024/workspace/swpp-2023-project-team-8/backend/app/models/user/authenticatable.rb|100.0%|6|0|6|
+|/Users/heka1024/workspace/swpp-2023-project-team-8/backend/app/models/user/check_inable.rb|100.0%|10|0|10|
+|/Users/heka1024/workspace/swpp-2023-project-team-8/backend/app/models/user/friendable.rb|100.0%|27|0|27|
+|/Users/heka1024/workspace/swpp-2023-project-team-8/backend/app/models/user_mission.rb|57.14%|4|3|7|
+|/Users/heka1024/workspace/swpp-2023-project-team-8/backend/app/services/list_place.rb|0.0%|0|16|16|
+|/Users/heka1024/workspace/swpp-2023-project-team-8/backend/app/services/recommend_places.rb|0.0%|0|20|20|
+|/Users/heka1024/workspace/swpp-2023-project-team-8/backend/app/validators/snu_mail_validator.rb|100.0%|5|0|5|
+|/Users/heka1024/workspace/swpp-2023-project-team-8/backend/lib/application_http_client.rb|0.0%|0|17|17|
+|/Users/heka1024/workspace/swpp-2023-project-team-8/backend/lib/hash_utils.rb|100.0%|3|0|3|
  
 
 ### Acceptance Testing
