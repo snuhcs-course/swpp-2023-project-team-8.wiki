@@ -14,9 +14,9 @@ Rev. 2.0 2023/12/3 - UI Requirements update
 
 ## Competitive Landscape
 
-Our services support 'Location sharing', 'Creating a meeting', and 'Mission', comparison with other services such as 'Life360', 'Zenly'.
+Our services support 'Share your location', 'Create a meeting', and 'Mission', comparison with other services such as 'Life360', 'Zenly'.
 <br><br>
-![11](https://github.com/snuhcs-course/swpp-2023-project-team-8/assets/113297078/fbe0a11d-9ed0-40aa-ae3a-ab61250f2fd5)
+![스크린샷 2023-12-10 151547](https://github.com/snuhcs-course/swpp-2023-project-team-8/assets/113297078/350ea890-18ad-4dd4-bd58-780cc4cd98ef)
 
 ## Functional Requirements
 ### Register & Login
