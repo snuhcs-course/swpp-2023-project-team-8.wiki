@@ -7,13 +7,14 @@ Rev. 1.2 2023/12/2 - User Stories update<br>
 Rev. 2.0 2023/12/3 - UI Requirements update
 
 ## Project Abstract
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;When I take classes at school, I sometimes feel like I want to meet my friends. I want to make an appointment with my friend, or I want to run into my friend by chance while walking down the street. I also want to know where my friends live even if I don't meet them in person. However, since each of my friends takes different subjects, it is difficult to know where they are currently. This problen was solved by sharing the location with friends without having to ask them where they are every time. 'ShafShaf' app will be an app that increases interaction between people within Seoul National University. If you are inside Seoul National University, you can find out the current location of your friends by displaying your location and the locations of your friends inside Seoul National University on the map. Sharing your location with friends will help you build friendships. You can schedule meetings with friends through the app. Additionally, there is a function that generates a notification when a friend is nearby and a function that allows you to collect badges through various missions.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;When I take classes at school, I sometimes feel like I want to meet my friends. I want to make an appointment with my friend, or I want to run into my friend by chance while walking down the street. I also want to know where my friends live even if I don't meet them in person. However, since each of my friends takes different subjects, it is difficult to know where they are currently. This problen was solved by sharing the location with friends without having to ask them where they are every time. 'ShafShaf' app will be an app that increases interaction between people within Seoul National University. If you are inside Seoul National University, you can find out the current location of your friends by displaying your location and the locations of your friends inside Seoul National University on the map. Sharing your location with friends will help you build friendships. You can schedule meetings with friends through the app. Additionally, you can collect badges via various missions, such as create meeting with more than 3 friends.
 
 ## Customer
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Our target is all students attending Seoul National University. Specifically, it is aimed at students who can disclose their location to their friends and want to be more active in meeting with friends.
 
 ## Competitive Landscape
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Our services support 'Location sharing', 'Creating a meeting', 'Friend notification nearby', and 'Mission', comparison with other services such as 'Life360', 'Zenly'.
+
+Our services support 'Location sharing', 'Creating a meeting', and 'Mission', comparison with other services such as 'Life360', 'Zenly'.
 <br><br>
 ![11](https://github.com/snuhcs-course/swpp-2023-project-team-8/assets/113297078/fbe0a11d-9ed0-40aa-ae3a-ab61250f2fd5)
 
@@ -110,33 +111,17 @@ Flow:
 5. User selects a location from the recommendations or sets a custom spot.
 6. User finalizes and shares the meetup details with the tagged friends.
 Alternative Flow:If the user is not satisfied with the recommended locations, they can search for and select an alternative location.<br>
-Postconditions: The meetup is created and all tagged friends receive an invitation/notification.
+Postconditions: The meetup is created and all tagged friends receive an invitation.
 
 * **Use Case:** Viewing and Accepting a Meetup Invitation
 
 Actor: Friend of the Meetup Creator <br>
 Preconditions: Friend is logged in and has received a meetup invitation.
 Flow:
-1. Friend receives a notification about the new meetup.
-2. Friend navigates to the “Meetups” tab to view the invitation and details.
-3. Friend views the meetup details, including date, time, location, and participants.
-4. Friend accepts the invitation
+1. Friend navigates to the “Meetups” tab to view the invitation and details.
+2. Friend views the meetup details, including date, time, location, and participants.
 Alternative Flow: Friend may decline the invitation <br>
 Postconditions: Their status (accepted/declined) is updated and visible to the meetup creator and other participants.
-
-### Notification of nearby friends
-* **User Stories:**<br>
-As a user, I want to meet a friend near me
-
-* **Use Case:** A notification appears when a friend is nearby
-
-Actor: User (a university member) <br>
-Preconditions: When turning on the main view page
-
-Flow:
-1. If a friend is within 10 m of the user's location, a notification will appear
-2. Notifications let the user’s know which friends are nearby
-3. The user can delete the notification text by directly pressing the close button or it will be automatically deleted when the friend move out of the 10 m radius
 
 ### Mission & Badge
 * **User Stories:**<br>
@@ -180,14 +165,7 @@ Flow:
 ### As a registered user, I want to see available missions that I can clear, so that I can be more encouraged to use this app and meet many people.
 (Given) The user has already logged in.<br>
 (When) User navigates to mission tab.<br>
-(Then) The application shows details of various missions.<br>
-### As a user who wants to meet my friends more often, I want to get notified by app when my friends are close enough to me, so that I can contact him/her to instantly meet up.
-(Given) Two users with friendship are very close.<br>
-(When) One user enters the app.<br>
-(Then) A notification is shown that friend is nearby.<br>
-
-
-
+(Then) The application shows details of various missions.
 
 
 ## Non-functional Requirements
