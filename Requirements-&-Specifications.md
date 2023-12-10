@@ -16,7 +16,7 @@ Rev. 2.0 2023/12/3 - UI Requirements update
 
 Our services support 'Share your location', 'Create a meeting', and 'Mission', comparison with other services such as 'Life360', 'Zenly'.
 <br><br>
-![스크린샷 2023-12-10 151547](https://github.com/snuhcs-course/swpp-2023-project-team-8/assets/113297078/350ea890-18ad-4dd4-bd58-780cc4cd98ef)
+![33](https://github.com/snuhcs-course/swpp-2023-project-team-8/assets/113297078/1b87474c-c213-43f7-ac5b-f805945deed1)
 
 ## Functional Requirements
 ### Register & Login
